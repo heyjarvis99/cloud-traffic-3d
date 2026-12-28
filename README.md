@@ -10,9 +10,9 @@ An interactive 3D web visualization built with **React**, **Vite**, and **Three.
 - **Network Isolation & Inspector**: Displays `Public Subnet` and `Private VPC` zones, protocol labels on glowing conduits, and a click-to-inspect component panel.
 
 ## Run Locally
-\`\`\`bash
+```bash
 npm install
 npm run dev
-\`\`\`
+```
 
 Open `http://localhost:5173` in your browser.
